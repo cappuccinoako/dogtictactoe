@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <title>tictactoe</title>
+</head>
+<body>
+    <h1>tic tac toe (emphasis on toe)</h1>
+    <div id="main">
+        <div id="selector">
+            <fieldset id="changeStartingPlayer">
+                <legend>starting player</legend>
+                <input type="radio" id="pStartX" value="X" name="startingPlayer" checked>
+                <label for="pStartX">X</label><br>
+                <input type="radio" id="pStartO" value="O" name="startingPlayer">
+                <label for="pStartO">O</label><br>
+            </fieldset>
+            <fieldset id="gameOptions">
+                <legend>game options</legend>
+                <label for="gameSize">game size:</label>
+                <select name="gameSize" id="gameSize">
+                    <option value="3" selected>3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                </select>
+                <label for="winCon">win con:</label>
+                <select name="winCon" id="winCon">
+                    <option value="3" selected>3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                </select>
+            </fieldset>
+        </div>
+        <div id="board"></div>
+        <div id="gameStatus">
+            <div id="playerturn">X's turn</div>
+            <button id="resetButton">reset</button>
+        </div>
+    </div>
+<script src="js/gamelogic.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/controller.js" defer></script>
+</body>
+
+</html>
